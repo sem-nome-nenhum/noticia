@@ -1,0 +1,25 @@
+ body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+        header, footer { background: #8b048b; color: white; padding: 1rem; text-align: center; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; }
+        main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        article { margin-bottom: 40px; 
+            
+            
+        }
+        aside { background: #e3c22e; padding: 15px; margin-top: 20px; border-left: 4px solid #8b048b; }
+        figure { text-align: center; background: #eee; padding: 10px; margin: 20px 0; 
+        border-radius: 20px;
+        }
+        figcaption { font-size: 0.9rem; color: #555; }
+    #titulo {
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-size: 40px;
+      }
+      .marcador{
+        background-color: #0aff3b;
+        
+      }
+      ul{
+        line-height: 1.8;
+      }
+      
